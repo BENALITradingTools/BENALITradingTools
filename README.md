@@ -21,7 +21,7 @@ I build installable web apps with a focus on clean interfaces, Arabic-first expe
 Personal money ledger: income, expenses, debts, savings goals, budgets and reports.
 
 - Installable PWA in Arabic, English and French
-- Optional cloud sync and AES-256 encrypted backups
+- Optional cloud sync and backups
 - PIN and device-based unlock
 
 ### [Masroufi · مصروفي](https://github.com/BENALITradingTools/Masroufi)
@@ -36,8 +36,5 @@ Voice and manual expense tracking in Arabic.
 ![JavaScript](https://img.shields.io/badge/JavaScript-0A1128?style=for-the-badge&logo=javascript&logoColor=D4AF37)
 ![HTML5](https://img.shields.io/badge/HTML5-0A1128?style=for-the-badge&logo=html5&logoColor=D4AF37)
 ![CSS](https://img.shields.io/badge/CSS-0A1128?style=for-the-badge&logo=css&logoColor=D4AF37)
-![PWA](https://img.shields.io/badge/PWA-0A1128?style=for-the-badge&logo=pwa&logoColor=D4AF37)
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-0A1128?style=for-the-badge&logo=cloudflareworkers&logoColor=D4AF37)
-![Chart.js](https://img.shields.io/badge/Chart.js-0A1128?style=for-the-badge&logo=chartdotjs&logoColor=D4AF37)
 
 <p align="center"><sub>Thanks for stopping by · شكراً لزيارتك</sub></p>
