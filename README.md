@@ -24,13 +24,6 @@ Personal money ledger: income, expenses, debts, savings goals, budgets and repor
 - Optional cloud sync and backups
 - PIN and device-based unlock
 
-### [Masroufi · مصروفي](https://github.com/BENALITradingTools/Masroufi)
-Voice and manual expense tracking in Arabic.
-
-- Push-to-talk voice entry
-- Local data with automatic IndexedDB backups
-- Service worker, CSV export, dark and light modes
-
 ## 🧰 Tech stack
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-0A1128?style=for-the-badge&logo=javascript&logoColor=D4AF37)
